@@ -178,7 +178,11 @@ def render_shot(data):
     elif shot.source == "hnKI4J8BIp0":
         filters.extend(["crop=1280:720:320:0", "scale=1920:1080"])
     elif shot.source == "JIsn0ISyG7U":
-        filters.extend(["crop=1440:810:240:0", "scale=1920:1080"])
+        filters.extend(["crop=1408:792:256:0", "scale=1920:1080"])
+    elif shot.source == "t9I-vDwJVnI":
+        filters.extend(["crop=1536:864:192:0", "scale=1920:1080"])
+    elif shot.source == "1Fn3yvsq_60":
+        filters.extend(["crop=1728:972:96:0", "scale=1920:1080"])
     if still:
         filters += ["scale=3840:2160", f"zoompan=z='1.013+0.00032*on':x='iw/2-iw/zoom/2':"
                     f"y='ih/2-ih/zoom/2':d={frames}:s=1920x1080:fps={FPS}"]
