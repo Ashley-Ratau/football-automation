@@ -1,0 +1,145 @@
+{
+  "bernabeu-exterior": {
+    "page": "https://commons.wikimedia.org/wiki/File:Real_Madrid%27s_Santiago_Bernab%C3%A9u_Stadium,_Madrid,_Spain_(Ank_Kumar)_05.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Real_Madrid%27s_Santiago_Bernab%C3%A9u_Stadium%2C_Madrid%2C_Spain_%28Ank_Kumar%29_05.jpg",
+    "artist": "Ank Kumar",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "bernabeu-field": {
+    "page": "https://commons.wikimedia.org/wiki/File:Estadio_Santiago_Bernab%C3%A9u_Madrid.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Estadio_Santiago_Bernab%C3%A9u_Madrid.jpg",
+    "artist": "Zoser",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "mbappe-madrid": {
+    "page": "https://commons.wikimedia.org/wiki/File:Kylian_Mbapp%C3%A9_against_M%C3%A1laga,_match_valid_for_the_third_round_of_La_Liga_on_August_30,_2026.png",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Kylian_Mbapp%C3%A9_against_M%C3%A1laga%2C_match_valid_for_the_third_round_of_La_Liga_on_August_30%2C_2026.png",
+    "artist": "Jester77aa08",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "vertical_focus": 0.22
+  },
+  "mourinho-portrait": {
+    "page": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mourinho_20250206_(1).jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Jos%C3%A9_Mourinho_20250206_%281%29.jpg",
+    "artist": "Zafer",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "vertical_focus": 0.19
+  },
+  "mourinho-sideline": {
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_AS_Roma_(UEFA_Euroleague_play-off,_2023-02-16)_42.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/FC_Salzburg_gegen_AS_Roma_%28UEFA_Euroleague_play-off%2C_2023-02-16%29_42.jpg",
+    "artist": "Werner100359",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "vertical_focus": 0.21
+  },
+  "mourinho-stance": {
+    "page": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mourinho_-_%D0%96%D0%BE%D0%B7%D0%B5_%D0%9C%D0%BE%D1%83%D1%80%D0%B8%D0%BD%D1%8C%D1%8E_(22362930671).jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/Jos%C3%A9_Mourinho_-_%D0%96%D0%BE%D0%B7%D0%B5_%D0%9C%D0%BE%D1%83%D1%80%D0%B8%D0%BD%D1%8C%D1%8E_%2822362930671%29.jpg",
+    "artist": "Aleksandr Osipov from Ukraine",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "racing-exterior": {
+    "page": "https://commons.wikimedia.org/wiki/File:Fachada_oeste_Campos_de_Sport_de_El_Sardinero.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Fachada_oeste_Campos_de_Sport_de_El_Sardinero.jpg",
+    "artist": "Emilio Gómez Fernández",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "racing-interior": {
+    "page": "https://commons.wikimedia.org/wiki/File:Estadio_El_Sardinero.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Estadio_El_Sardinero.jpg",
+    "artist": "HOLOGUACHU",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "trent-liverpool": {
+    "page": "https://commons.wikimedia.org/wiki/File:Liverpool_FC_gegen_1._FSV_Mainz_05_(Testspiel_23._Juli_2021)_23.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Liverpool_FC_gegen_1._FSV_Mainz_05_%28Testspiel_23._Juli_2021%29_23.jpg",
+    "artist": "Werner100359",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "vertical_focus": 0.28
+  },
+  "trent-set-piece": {
+    "page": "https://commons.wikimedia.org/wiki/File:Trent_Alexander_Arnold_2022.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/39/Trent_Alexander_Arnold_2022.jpg",
+    "artist": "Dudek1337",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "vertical_focus": 0.44
+  },
+  "trent-touchline": {
+    "page": "https://commons.wikimedia.org/wiki/File:Manchester_United_v_Liverpool,_24_October_2021_(21).jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Manchester_United_v_Liverpool%2C_24_October_2021_%2821%29.jpg",
+    "artist": "Ardfern",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "vertical_focus": 0.28
+  },
+  "trent-young": {
+    "page": "https://commons.wikimedia.org/wiki/File:Trent_Alexander_Arnold_2016.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/Trent_Alexander_Arnold_2016.jpg",
+    "artist": "joshjdss",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "vertical_focus": 0.24
+  },
+  "valverde-action": {
+    "page": "https://commons.wikimedia.org/wiki/File:URUGUAY_5_%E2%80%93_PANAM%C3%81_0_-_220611-7141-jikatu.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/URUGUAY_5_%E2%80%93_PANAM%C3%81_0_-_220611-7141-jikatu.jpg",
+    "artist": "jikatu",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "valverde-madrid": {
+    "page": "https://commons.wikimedia.org/wiki/File:Federico_Valverde_Real_Madrid_2018.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Federico_Valverde_Real_Madrid_2018.jpg",
+    "artist": "All-Pro Reels from District of Columbia, USA",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "vertical_focus": 0.14
+  },
+  "valverde-portrait": {
+    "page": "https://commons.wikimedia.org/wiki/File:Federico_Valverde_2021.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Federico_Valverde_2021.jpg",
+    "artist": "Real Madrid",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "valverde-recovery": {
+    "page": "https://commons.wikimedia.org/wiki/File:URUGUAY_5_%E2%80%93_PANAM%C3%81_0_-_220611-7207-jikatu.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/URUGUAY_5_%E2%80%93_PANAM%C3%81_0_-_220611-7207-jikatu.jpg",
+    "artist": "jikatu",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "valverde-trophy": {
+    "page": "https://commons.wikimedia.org/wiki/File:Ofrenda_de_la_Liga_y_la_Champions-25-L.Mill%C3%A1n_(52109523814).jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/Ofrenda_de_la_Liga_y_la_Champions-25-L.Mill%C3%A1n_%2852109523814%29.jpg",
+    "artist": "Fotografías Archimadrid.es",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "vini-close": {
+    "page": "https://commons.wikimedia.org/wiki/File:Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207.jpg",
+    "artist": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "vertical_focus": 0.22
+  },
+  "vini-interview": {
+    "page": "https://commons.wikimedia.org/wiki/File:Vinicius_Jr_2021.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Vinicius_Jr_2021.jpg",
+    "artist": "Real Madrid",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "vertical_focus": 0.2
+  }
+}

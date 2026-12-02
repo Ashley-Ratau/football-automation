@@ -302,20 +302,17 @@ def mix(stems, events, shots, end):
     # Subtle impacts support the selection and substitution beats.
     for shot in shots:
         if ((shot.scene == "team_sheet" and shot.source in ("@valverde", "@third"))
-                or (shot.scene == "villarreal" and shot.start in (575, 1111, 1132))):
+                or (shot.scene == "villarreal" and shot.source in (
+                    "@claim-substitution", "@claim-one-goal", "@claim-valverde-portrait"
+                ))):
             add_effect(shot.at, 0.46, 0.036, 75)
-    for scene, start, delta, length, level in [
-        ("villarreal", 1091.8, 0.0, 1.2, 0.18),
-        ("villarreal", 575, 0.0, 1.4, 0.14),
-        ("liverpool", 757, 0.0, 2.0, 0.12),
-    ]:
-        shot = next(s for s in shots if s.scene == scene and s.start == start)
-        length = min(length, shot.end - shot.at)
-        atmosphere = audio_file(shot.path, f"atmos_{start}", "highpass=f=120,lowpass=f=1900,"
-                                f"afade=t=in:d=0.18,afade=t=out:st={max(0.18, length - 0.33)}:d=0.31",
-                                start, length)
-        first = round((shot.at + delta) * SR)
-        sfx[first:first + len(atmosphere)] += atmosphere * level
+    shot = next(s for s in shots if s.scene == "liverpool" and s.start == 757)
+    length = min(2.0, shot.end - shot.at)
+    atmosphere = audio_file(shot.path, "atmos_liverpool", "highpass=f=120,lowpass=f=1900,"
+                            f"afade=t=in:d=0.18,afade=t=out:st={max(0.18, length - 0.33)}:d=0.31",
+                            shot.start, length)
+    first = round(shot.at * SR)
+    sfx[first:first + len(atmosphere)] += atmosphere * 0.12
     out = CACHE / "mix.wav"
     write_wav(out, voice + music + sfx)
     write_wav(CACHE / "voice_only.wav", voice)

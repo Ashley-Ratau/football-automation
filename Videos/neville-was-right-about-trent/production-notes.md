@@ -4,13 +4,15 @@ The film opens with Neville’s March 2025 warning and narration about Real Soci
 
 The narration uses the ElevenLabs Instant Voice Clone named **Ashley Ratau - Ash Football Narration**. The training audio was assembled from five sections of Ashley's narration from *Carles Puyol Was Right All Along* and cleaned with audio isolation. Multilingual v2 gave the closer delivery in an opening comparison with Eleven v4. The narration is 10% faster than in the first cloned-voice cut, at a pitch-preserving tempo of 0.946 relative to the raw voiceover. Consecutive narration scenes have about half a second of breathing room with the music continuing underneath. Shots and captions follow the updated narration timing.
 
+The copyright revision replaces the excerpts from the Villarreal, Racing and Sevilla broadcasts with licensed archive photos, Real Madrid training footage, existing presentation footage and generic AI-generated football cutaways. It also removes two Villarreal broadcast ambience samples. The replacement shots retain the original cue points. Image credits and the cutaway disclosure are in the description.
+
 ## Rebuild
 
 Run these commands from this folder after running `bash scripts/check-cloud.sh` at the repository root.
 
 1. Put the source videos in `assets/clips/` as `<YouTube ID>.mp4`. The IDs appear in `script.json` and `visual_plan.json`. Use the repository's documented yt-dlp format.
 2. Add the three tracks listed in the description to `assets/music/`, with each track's title as the filename plus `.mp3`.
-3. Run `python3 fetch_stills.py` and `python3 prepare_broll.py`.
+3. Run `python3 fetch_stills.py`, `python3 prepare_broll.py` and `python3 fetch_claim_stills.py`. Extract the production archive of generated cutaways into `assets/broll/`.
 4. Configure the ElevenLabs API key and set `ELEVENLABS_VOICE_ID` to the ID of **Ashley Ratau - Ash Football Narration** in the account. Run `python3 produce_audio.py` to generate the narration and its timestamp alignment.
 5. Run `python3 build.py --plan` to check the shot ranges. Run `python3 build.py` for the master. It contains a captioned 1080p video track and stereo AAC.
 

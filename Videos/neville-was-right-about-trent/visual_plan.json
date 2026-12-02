@@ -5,13 +5,13 @@
     ["Right-back","@valverde",0,""],
     ["On the bench","@third",0,""],
     ["Madrid have two","hnKI4J8BIp0",57,"mono"],
-    ["José Mourinho started","jntC-JcFM3A",1168.2,""]
+    ["José Mourinho started","@claim-mourinho-portrait",0,""]
   ],
   "hook": [
-    ["","jntC-JcFM3A",1,"mono"],
-    ["Vinícius","jntC-JcFM3A",1064,""],
-    ["While everyone","jntC-JcFM3A",1093.5,""],
-    ["the position Trent","jntC-JcFM3A",590,""],
+    ["","@claim-tunnel",0,"mono"],
+    ["Vinícius","@claim-vini-interview",0,""],
+    ["While everyone","@claim-red-card",0,""],
+    ["the position Trent","@claim-touchline",0,""],
     ["Here's why","@midfield",0,""]
   ],
   "arrival": [
@@ -34,7 +34,7 @@
     ["","th6WHv7auUQ",148,""],
     ["Neville's point","Alfy5o0aBgY",2071,"mono"],
     ["A right-back","Yxlb0rI_EUc",445,""],
-    ["and still leave","jntC-JcFM3A",947,"mono"],
+    ["and still leave","@claim-trent-touchline",0,"mono"],
     ["In May","@squad",0,""]
   ],
   "injuries": [
@@ -85,62 +85,62 @@
     ["A good emergency","Jkwzk0_u-DY",160,"mono"]
   ],
   "villarreal": [
-    ["","jntC-JcFM3A",16,""],
-    ["Trent starts","jntC-JcFM3A",140.18,""],
-    ["sends Mbappé","jntC-JcFM3A",141.9,""],
-    ["That's exactly","jntC-JcFM3A",144.64,""],
-    ["In the second","jntC-JcFM3A",575,""],
-    ["Then Vinícius","jntC-JcFM3A",1068,""],
-    ["gets a red card","jntC-JcFM3A",1091.8,""],
-    ["Madrid have","jntC-JcFM3A",1111,""],
-    ["Mourinho moves","jntC-JcFM3A",1132,""]
+    ["","@claim-bernabeu-field",0,""],
+    ["Trent starts","th6WHv7auUQ",201,""],
+    ["sends Mbappé","@claim-mbappe-madrid",0,""],
+    ["That's exactly","@claim-passing",0,""],
+    ["In the second","@claim-substitution",0,""],
+    ["Then Vinícius","@claim-vini-close",0,""],
+    ["gets a red card","@claim-dismissal",0,""],
+    ["Madrid have","@claim-one-goal",0,""],
+    ["Mourinho moves","@claim-valverde-portrait",0,""]
   ],
   "valverde": [
-    ["","jntC-JcFM3A",213,""],
-    ["When Madrid","jntC-JcFM3A",1241,""],
-    ["When they lose","jntC-JcFM3A",1318,""],
-    ["Mourinho can","jntC-JcFM3A",1165,""],
+    ["","t9I-vDwJVnI",4.04,""],
+    ["When Madrid","@claim-valverde-action",0,""],
+    ["When they lose","@claim-recovery",0,""],
+    ["Mourinho can","@claim-mourinho-stance",0,""],
     ["The adjustment","@villarreal",0,""]
   ],
   "shape": [
-    ["","jntC-JcFM3A",38,"mono"],
-    ["If the winger","jntC-JcFM3A",1250,""],
-    ["If that pass","jntC-JcFM3A",1330,""],
+    ["","@claim-lineup",0,"mono"],
+    ["If the winger","t9I-vDwJVnI",42.9,""],
+    ["If that pass","@claim-press",0,""],
     ["With Dumfries","9fwhw2NHyVA",272,""],
     ["With Trent","Yxlb0rI_EUc",472,""],
-    ["Different strengths","jntC-JcFM3A",1340,""]
+    ["Different strengths","@claim-defending",0,""]
   ],
   "minutes": [
-    ["","wOPfaS4mjSk",51,""],
+    ["","@claim-bench",0,""],
     ["In the Clásico","@clasico",0,""],
     ["Dumfries was","@dumfries2",0,""],
     ["Trent came","th6WHv7auUQ",192,""],
     ["That was","th6WHv7auUQ",187,""],
-    ["He did start","Ggtws6t5Nwo",240,""],
-    ["and played","Ggtws6t5Nwo",215,""],
-    ["A week like","Ggtws6t5Nwo",332,""]
+    ["He did start","@claim-racing-exterior",0,""],
+    ["and played","@claim-racing-interior",0,""],
+    ["A week like","@claim-warmup",0,""]
   ],
   "start_count": [
-    ["","Ggtws6t5Nwo",0,"mono"],
-    ["By the Racing","Ggtws6t5Nwo",15,""],
+    ["","@claim-bernabeu-exterior",0,"mono"],
+    ["By the Racing","@claim-trent-set-piece",0,""],
     ["By the Real","th6WHv7auUQ",173,""],
     ["And after the Inter","CdRjSMC-leI",310,""],
     ["hadn't played","Jkwzk0_u-DY",48,""]
   ],
   "celta": [
-    ["","Ggtws6t5Nwo",310,""],
+    ["","@claim-training-cones",0,""],
     ["That one","@celta",0,""],
     ["By December","@sociedad",0,""],
     ["with both","t9I-vDwJVnI",23.4,""],
-    ["Those opportunities","Ggtws6t5Nwo",518,""],
-    ["Trent has had","Ggtws6t5Nwo",420,""],
-    ["What he hasn't","jntC-JcFM3A",46,"mono"]
+    ["Those opportunities","@claim-valverde-trophy",0,""],
+    ["Trent has had","@claim-trent-liverpool",0,""],
+    ["What he hasn't","@claim-valverde-madrid",0,"mono"]
   ],
   "mourinho": [
     ["","hnKI4J8BIp0",106,""],
     ["His line","hnKI4J8BIp0",233,""],
     ["You can believe","Yxlb0rI_EUc",319,""],
-    ["When you've found","wOPfaS4mjSk",500,""]
+    ["When you've found","@claim-mourinho-sideline",0,""]
   ],
   "fair": [
     ["","th6WHv7auUQ",164,"mono"],
@@ -148,14 +148,14 @@
     ["He had to","hnKI4J8BIp0",72,""],
     ["He got back","@england",0,""],
     ["There are still","Yxlb0rI_EUc",547,""],
-    ["Watch the one","jntC-JcFM3A",156,""],
-    ["on a day","jntC-JcFM3A",585,"mono"]
+    ["Watch the one","@claim-pass-lane",0,""],
+    ["on a day","@claim-trent-young",0,"mono"]
   ],
   "verdict": [
     ["","Alfy5o0aBgY",2080.7,"mono"],
     ["He named Valverde","t9I-vDwJVnI",0,""],
     ["And the thing","th6WHv7auUQ",42,"mono"],
-    ["Madrid already had","jntC-JcFM3A",1270,""],
+    ["Madrid already had","@claim-valverde-recovery",0,""],
     ["Now Mourinho","hnKI4J8BIp0",112.5,""],
     ["So the next","th6WHv7auUQ",206,""],
     ["can he give","th6WHv7auUQ",80.88,"mono"],
