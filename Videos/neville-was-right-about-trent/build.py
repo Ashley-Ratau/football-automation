@@ -17,7 +17,7 @@ ASSETS = ROOT / "assets"
 CACHE = ROOT / "_tmp" / "cut"
 CACHE.mkdir(parents=True, exist_ok=True)
 FPS, SR = 25, 44100
-PACE = 0.96
+PACE = 0.86
 PAD = 0.25
 TITLE = "Gary Neville Was Right About Trent"
 CAPTION_HEADER = """[Script Info]

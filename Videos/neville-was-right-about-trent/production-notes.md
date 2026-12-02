@@ -1,6 +1,8 @@
 # Gary Neville Was Right About Trent
 
-The film opens with Neville’s March 2025 warning and narration about Real Sociedad's starting lineup on 2 December 2026. That lineup is the cutoff for the selection story. The revised edit uses footage and photographic stills throughout, with captions during Liam's narration. Inserts play clean. Added top labels, quote panels, statistics panels, tactical cards and the opening and closing title cards have been removed. The closing narration finishes over footage that fades out. Music attribution is in the description draft.
+The film opens with Neville’s March 2025 warning and narration about Real Sociedad's starting lineup on 2 December 2026. That lineup is the cutoff for the selection story. The revised edit uses footage and photographic stills throughout, with captions during narration. The four inserts play without added captions. The edit has no added top labels, panels or title cards. The closing narration finishes over footage that fades out. Music attribution is in the description draft.
+
+The narration uses the ElevenLabs Instant Voice Clone named **Ashley Ratau - Ash Football Narration**. The training audio was assembled from five sections of Ashley's narration from *Carles Puyol Was Right All Along* and cleaned with audio isolation. Multilingual v2 gave the closer delivery in an opening comparison with Eleven v4. The edit applies a 0.86 narration tempo with pitch preserved and uses the new alignment to time captions and shots.
 
 ## Rebuild
 
@@ -9,7 +11,7 @@ Run these commands from this folder after running `bash scripts/check-cloud.sh` 
 1. Put the source videos in `assets/clips/` as `<YouTube ID>.mp4`. The IDs appear in `script.json` and `visual_plan.json`. Use the repository's documented yt-dlp format.
 2. Add the three tracks listed in the description to `assets/music/`, with each track's title as the filename plus `.mp3`.
 3. Run `python3 fetch_stills.py` and `python3 prepare_broll.py`.
-4. Create the narration directory with `mkdir -p assets/vo`, then run `python3 produce_audio.py` with an ElevenLabs key configured. The script uses Liam and stores timestamp alignment alongside the audio.
+4. Configure the ElevenLabs API key and set `ELEVENLABS_VOICE_ID` to the ID of **Ashley Ratau - Ash Football Narration** in the account. Run `python3 produce_audio.py` to generate the narration and its timestamp alignment.
 5. Run `python3 build.py --plan` to check the shot ranges. Run `python3 build.py` for the master. It contains a captioned 1080p video track and stereo AAC.
 
 ## Reporting
