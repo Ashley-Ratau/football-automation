@@ -19,6 +19,7 @@ CACHE.mkdir(parents=True, exist_ok=True)
 FPS, SR = 25, 44100
 PACE = 0.946
 PAD = 0.25
+VO_TO_VO_PAD = 0.52
 TITLE = "Gary Neville Was Right About Trent"
 CAPTION_HEADER = """[Script Info]
 ScriptType: v4.00+
@@ -108,7 +109,7 @@ def timeline():
     quotes = json_file(ROOT / "soundbites.json")
     shots, captions, stems, events = [], [], [], {}
     now = 0.0
-    for scene in script:
+    for scene_index, scene in enumerate(script):
         name = scene["name"]
         events[name] = now
         if scene["type"] == "vo":
@@ -131,7 +132,9 @@ def timeline():
             length = end - start
             shots.append(Shot(now, name, scene["clip"], start))
             stems.append((name, "quote", now, str(shots[-1].path), start, length))
-        now = snapped(now + length + PAD)
+        next_scene = script[scene_index + 1] if scene_index + 1 < len(script) else None
+        pad = VO_TO_VO_PAD if next_scene and scene["type"] == next_scene["type"] == "vo" else PAD
+        now = snapped(now + length + pad)
     end = snapped(now + 0.76)
     shots[-1].fade_out = 0.64
     for shot, following in zip(shots, shots[1:] + [Shot(end, "end", "", 0)]):

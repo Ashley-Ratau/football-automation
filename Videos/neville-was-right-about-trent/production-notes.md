@@ -2,7 +2,7 @@
 
 The film opens with Neville’s March 2025 warning and narration about Real Sociedad's starting lineup on 2 December 2026. That lineup is the cutoff for the selection story. The revised edit uses footage and photographic stills throughout, with captions during narration. The four inserts play without added captions. The edit has no added top labels, panels or title cards. The closing narration finishes over footage that fades out. Music attribution is in the description draft.
 
-The narration uses the ElevenLabs Instant Voice Clone named **Ashley Ratau - Ash Football Narration**. The training audio was assembled from five sections of Ashley's narration from *Carles Puyol Was Right All Along* and cleaned with audio isolation. Multilingual v2 gave the closer delivery in an opening comparison with Eleven v4. The narration is 10% faster than in the first cloned-voice cut, at a pitch-preserving tempo of 0.946 relative to the raw voiceover. Shots and captions follow the updated narration timing.
+The narration uses the ElevenLabs Instant Voice Clone named **Ashley Ratau - Ash Football Narration**. The training audio was assembled from five sections of Ashley's narration from *Carles Puyol Was Right All Along* and cleaned with audio isolation. Multilingual v2 gave the closer delivery in an opening comparison with Eleven v4. The narration is 10% faster than in the first cloned-voice cut, at a pitch-preserving tempo of 0.946 relative to the raw voiceover. Consecutive narration scenes have about half a second of breathing room with the music continuing underneath. Shots and captions follow the updated narration timing.
 
 ## Rebuild
 
