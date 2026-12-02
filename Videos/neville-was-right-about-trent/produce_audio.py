@@ -29,7 +29,7 @@ def speech(scene, options, key):
             'style': options.style,
             'use_speaker_boost': True,
         },
-        'seed': options.seed,
+        'seed': options.seed if options.seed is not None else scene.get('seed', 77),
     }
     generation = {'voice_id': options.voice_id, 'payload': payload}
     digest = hashlib.sha256(json.dumps(generation, sort_keys=True).encode()).hexdigest()
@@ -65,7 +65,7 @@ def main():
     parser.add_argument('--model', default='eleven_multilingual_v2')
     parser.add_argument('--stability', type=float, default=0.42)
     parser.add_argument('--style', type=float, default=0.10)
-    parser.add_argument('--seed', type=int, default=77)
+    parser.add_argument('--seed', type=int)
     parser.add_argument('--output-dir', type=Path, default=P / 'assets' / 'vo')
     parser.add_argument('scenes', nargs='*')
     options = parser.parse_args()
