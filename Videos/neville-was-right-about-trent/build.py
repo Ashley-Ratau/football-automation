@@ -12,8 +12,6 @@ import wave
 
 import numpy as np
 
-import edit_graphics as graphics
-
 ROOT = Path(__file__).resolve().parent
 ASSETS = ROOT / "assets"
 CACHE = ROOT / "_tmp" / "cut"
@@ -43,9 +41,9 @@ class Shot:
     scene: str
     source: str
     start: float
-    graphic: str = ""
     grade: str = ""
     end: float = 0.0
+    fade_out: float = 0.0
 
     @property
     def path(self):
@@ -118,32 +116,24 @@ def timeline():
             text, char_times, words = vo_alignment(json_file(path.with_suffix(".json")), now)
             captions.extend(caption_chunks(words))
             offset = 0
-            for term, source, start, graphic, grade in plan[name]:
+            for term, source, start, grade in plan[name]:
                 at = now
                 if term:
                     index = text.index(term, offset)
                     offset = index + len(term)
                     at += max(0, char_times[index] / PACE - 0.10)
-                shots.append(Shot(snapped(at), name, source, start, graphic, grade))
+                shots.append(Shot(snapped(at), name, source, start, grade))
             length = duration(path) / PACE
             stems.append((name, "vo", now, str(path), 0, length))
         else:
             quote = quotes[name]
             start, end = quote["in"], quote["out"]
             length = end - start
-            shots.append(Shot(now, name, scene["clip"], start, "source:" + quote["credit"]))
-            for delta, text in quote.get("changes", []):
-                shots.append(Shot(snapped(now + delta), name, scene["clip"], start + delta, text))
-            captions.extend((now + a, now + b, text) for a, b, text in quote["captions"])
+            shots.append(Shot(now, name, scene["clip"], start))
             stems.append((name, "quote", now, str(shots[-1].path), start, length))
         now = snapped(now + length + PAD)
-        if name == "hook":
-            events["title"] = now
-            shots.append(Shot(now, "title", "th6WHv7auUQ", 62, "opening_title", "mono"))
-            now = snapped(now + 2.64)
-    shots.append(Shot(now, "ending", "th6WHv7auUQ", 46, "end_title", "mono"))
-    events["ending"] = now
-    end = snapped(now + 4.16)
+    end = snapped(now + 0.76)
+    shots[-1].fade_out = 0.64
     for shot, following in zip(shots, shots[1:] + [Shot(end, "end", "", 0)]):
         shot.end = following.at
         if shot.end - shot.at < 0.24:
@@ -171,8 +161,7 @@ def render_shot(data):
     out = CACHE / f"{index:03d}.mp4"
     caps = ass_rows(captions, shot.at, shot.end)
     frames = round(shot.end * FPS) - round(shot.at * FPS)
-    signature = repr((shot, shot.path.stat().st_mtime_ns, caps, Path(__file__).stat().st_mtime_ns,
-                      Path(graphics.__file__).stat().st_mtime_ns))
+    signature = repr((shot, shot.path.stat().st_mtime_ns, caps, Path(__file__).stat().st_mtime_ns))
     digest = hashlib.sha256(signature.encode()).hexdigest()
     stamp = out.with_suffix(".sha")
     if out.exists() and stamp.exists() and stamp.read_text() == digest:
@@ -183,8 +172,13 @@ def render_shot(data):
         args.extend(["-ss", shot.start])
     args.extend(["-i", shot.path])
     filters = ["scale=1920:1080:force_original_aspect_ratio=increase", "crop=1920:1080", "setsar=1"]
-    if shot.graphic == "neville_name":
-        filters.extend(["crop=1680:944:10:64", "scale=1920:1080"])
+    if shot.scene == "deeney":
+        # Frame the speaker above the broadcaster's baked-in headline.
+        filters.extend(["crop=1536:864:192:0", "scale=1920:1080"])
+    elif shot.source == "hnKI4J8BIp0":
+        filters.extend(["crop=1280:720:320:0", "scale=1920:1080"])
+    elif shot.source == "JIsn0ISyG7U":
+        filters.extend(["crop=1440:810:240:0", "scale=1920:1080"])
     if still:
         filters += ["scale=3840:2160", f"zoompan=z='1.013+0.00032*on':x='iw/2-iw/zoom/2':"
                     f"y='ih/2-ih/zoom/2':d={frames}:s=1920x1080:fps={FPS}"]
@@ -198,16 +192,10 @@ def render_shot(data):
         filters.append("eq=contrast=1.045:saturation=0.79:brightness=-0.012")
     if not shot.source.startswith("@pitch"):
         filters.append("vignette=angle=PI/7")
-    if shot.scene == "ending":
-        filters.append("fade=t=out:st=3.3:d=0.84")
+    if shot.fade_out:
+        length = frames / FPS
+        filters.append(f"fade=t=out:st={length - shot.fade_out}:d={shot.fade_out}")
     video = ",".join(filters)
-    if shot.graphic:
-        overlay = out.with_suffix(".png")
-        graphics.graphic(shot.graphic, overlay)
-        args.extend(["-i", overlay])
-        video = f"[0:v]{video}[base];[base][1:v]overlay=0:0"
-        if shot.scene == "ending":
-            video += ",fade=t=out:st=3.33:d=0.81"
     if caps:
         cap_path = out.with_suffix(".ass")
         cap_path.write_text(CAPTION_HEADER + caps, encoding="utf-8")
@@ -274,7 +262,7 @@ def mix(stems, events, shots, end):
     envelope = np.interp(np.arange(n), np.arange(len(smooth)) * 441, smooth).astype(np.float32)
     tracks = [
         ("Dark Times", 0.0, events["arrival"] + 1.5, 0.67),
-        ("Echoes of Time v2", events["title"], events["villarreal"] + 2.0, 0.52),
+        ("Echoes of Time v2", events["arrival"], events["villarreal"] + 2.0, 0.52),
         ("Dark Times", events["villarreal"], events["fair"] + 2.0, 0.51),
         ("Lasting Hope", events["fair"], end, 0.59),
     ]
@@ -304,12 +292,11 @@ def mix(stems, events, shots, end):
         first = round(t * SR)
         sfx[first:first + count] += sound[:, None]
 
-    # Lineup and score reveal impacts sit beneath the speaking voice.
+    # Subtle impacts support the selection and substitution beats.
     for shot in shots:
-        if shot.graphic in ("lineup2", "lineup3", "sub51", "score", "valv"):
+        if ((shot.scene == "team_sheet" and shot.source in ("@valverde", "@third"))
+                or (shot.scene == "villarreal" and shot.start in (575, 1111, 1132))):
             add_effect(shot.at, 0.46, 0.036, 75)
-    add_effect(events["title"], 0.9, 0.075, 76)
-    add_effect(events["ending"], 0.95, 0.064, 65)
     for scene, start, delta, length, level in [
         ("villarreal", 1091.8, 0.0, 1.2, 0.18),
         ("villarreal", 575, 0.0, 1.4, 0.14),
@@ -361,7 +348,7 @@ def main():
     if options.plan:
         for shot in shots:
             print(f"{shot.at:7.2f}  {shot.end-shot.at:5.2f}  {shot.scene:13s} {shot.source:15s}"
-                  f" @ {shot.start:7.2f}  {shot.graphic}")
+                  f" @ {shot.start:7.2f}")
         return
     out = ROOT / "final video" / (TITLE + ".mp4")
     out.parent.mkdir(exist_ok=True)

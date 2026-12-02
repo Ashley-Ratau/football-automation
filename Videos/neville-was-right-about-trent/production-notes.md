@@ -1,6 +1,6 @@
 # Gary Neville Was Right About Trent
 
-The film opens with Neville’s March 2025 warning and the Real Sociedad starting lineup on 2 December 2026. That lineup is the cutoff for the selection story. Its graphics reflect the starting team and substitutes at kickoff. The opening changes framing when Neville names Valverde.
+The film opens with Neville’s March 2025 warning and narration about Real Sociedad's starting lineup on 2 December 2026. That lineup is the cutoff for the selection story. The revised edit uses footage and photographic stills throughout, with captions during Liam's narration. Inserts play clean. Added top labels, quote panels, statistics panels, tactical cards and the opening and closing title cards have been removed. The closing narration finishes over footage that fades out. Music attribution is in the description draft.
 
 ## Rebuild
 
@@ -20,4 +20,4 @@ Run these commands from this folder after running `bash scripts/check-cloud.sh` 
 - Against Villarreal, Madrid replaced Trent with Vinícius in the 52nd minute. Vinícius was later sent off. Valverde assisted the winner and moved to right-back. https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-madrid-villarreal-j8-liga-10-10-2026
 - Madrid withdrew Trent in the 57th minute against Celta. Trent had five league starts as of the 2 December reporting. The film uses starts and dated match examples because the reported aggregate minutes after Villarreal differ across sources. https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-real-madrid-rc-celta-13 · https://www.liverpool.com/liverpool-fc-news/features/trent-alexander-arnold-mourinho-madrid-34999365
 
-Broadcast, interview and still-image usage rights remain unverified. Incompetech’s music license and attribution are included in the description draft and the film credits.
+Broadcast, interview and still-image usage rights remain unverified. Incompetech’s music license and attribution are included in the description draft.

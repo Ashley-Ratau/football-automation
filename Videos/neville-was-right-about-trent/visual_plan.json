@@ -1,165 +1,165 @@
 {
   "team_sheet": [
-    ["", "th6WHv7auUQ", 155, "source:ARCHIVE · JUNE 2025", "mono"],
-    ["Now look", "@lineup", 0, "lineup1", "dim"],
-    ["Right-back", "@valverde", 0, "lineup2", "dim"],
-    ["On the bench", "@third", 0, "lineup3", "dim"],
-    ["Madrid have two", "hnKI4J8BIp0", 57, "source:JOSÉ MOURINHO · REAL MADRID", "mono"],
-    ["José Mourinho started", "t9I-vDwJVnI", 52.3, "source:FEDERICO VALVERDE · REAL MADRID ARCHIVE", ""]
+    ["","th6WHv7auUQ",155,"mono"],
+    ["Now look","th6WHv7auUQ",180,""],
+    ["Right-back","@valverde",0,""],
+    ["On the bench","@third",0,""],
+    ["Madrid have two","hnKI4J8BIp0",57,"mono"],
+    ["José Mourinho started","jntC-JcFM3A",1168.2,""]
   ],
   "hook": [
-    ["", "jntC-JcFM3A", 1, "source:REAL MADRID vs VILLARREAL · 10 OCT 2026", "mono"],
-    ["Vinícius", "jntC-JcFM3A", 1064, "", ""],
-    ["While everyone", "jntC-JcFM3A", 1093.5, "", ""],
-    ["the position Trent", "jntC-JcFM3A", 590, "", ""],
-    ["Here's why", "@midfield", 0, "headline:MIDFIELD?", "dim"]
+    ["","jntC-JcFM3A",1,"mono"],
+    ["Vinícius","jntC-JcFM3A",1064,""],
+    ["While everyone","jntC-JcFM3A",1093.5,""],
+    ["the position Trent","jntC-JcFM3A",590,""],
+    ["Here's why","@midfield",0,""]
   ],
   "arrival": [
-    ["", "th6WHv7auUQ", 4, "source:MADRID · 12 JUN 2025", ""],
-    ["Madrid white", "th6WHv7auUQ", 68, "", ""],
-    ["addressed", "th6WHv7auUQ", 106, "", ""],
-    ["learning", "th6WHv7auUQ", 77, "", "mono"],
-    ["You could see", "th6WHv7auUQ", 53, "", ""],
-    ["Madrid reportedly", "7-nQGIp3kbg", 3, "headline:REPORTED €10M", "dim"],
-    ["his Liverpool contract", "th6WHv7auUQ", 36, "", ""]
+    ["","th6WHv7auUQ",4,""],
+    ["Madrid white","th6WHv7auUQ",68,""],
+    ["addressed","th6WHv7auUQ",106,""],
+    ["learning","th6WHv7auUQ",77,"mono"],
+    ["You could see","th6WHv7auUQ",53,""],
+    ["Madrid reportedly","th6WHv7auUQ",8,""],
+    ["his Liverpool contract","th6WHv7auUQ",36,""]
   ],
   "liverpool": [
-    ["", "IpQzHz38Cxw", 757, "source:LIVERPOOL · APRIL 2025", ""],
-    ["on the right", "Yxlb0rI_EUc", 145, "source:LIVERPOOL · ARCHIVE", ""],
-    ["One switch", "Yxlb0rI_EUc", 296, "", ""],
-    ["A pass in behind", "Yxlb0rI_EUc", 417, "", ""],
-    ["When he's doing", "IpQzHz38Cxw", 722, "", ""]
+    ["","IpQzHz38Cxw",757,""],
+    ["on the right","Yxlb0rI_EUc",145,""],
+    ["One switch","Yxlb0rI_EUc",296,""],
+    ["A pass in behind","Yxlb0rI_EUc",417,""],
+    ["When he's doing","IpQzHz38Cxw",722,""]
   ],
   "question": [
-    ["", "th6WHv7auUQ", 148, "source:REAL MADRID · JUNE 2025", ""],
-    ["Neville's point", "Alfy5o0aBgY", 2071, "source:STICK TO FOOTBALL · 27 MAR 2025", "mono"],
-    ["A right-back", "Yxlb0rI_EUc", 445, "", ""],
-    ["and still leave", "jntC-JcFM3A", 947, "", "mono"],
-    ["In May", "@squad", 0, "tuchel", "dim"]
+    ["","th6WHv7auUQ",148,""],
+    ["Neville's point","Alfy5o0aBgY",2071,"mono"],
+    ["A right-back","Yxlb0rI_EUc",445,""],
+    ["and still leave","jntC-JcFM3A",947,"mono"],
+    ["In May","@squad",0,""]
   ],
   "injuries": [
-    ["", "th6WHv7auUQ", 196, "source:REAL MADRID · 2025/26", "mono"],
-    ["In September", "@hamstring", 0, "injury1", ""],
-    ["In December", "@thigh", 0, "injury2", ""],
-    ["Those were", "1Fn3yvsq_60", 5, "source:FOOTBALL CARNAGE · DECEMBER 2025", "mono"],
-    ["In January", "@arbeloa", 0, "coaches", "dim"],
-    ["By the end", "th6WHv7auUQ", 139, "prior", "dim"]
+    ["","th6WHv7auUQ",196,"mono"],
+    ["In September","@hamstring",0,""],
+    ["In December","@thigh",0,""],
+    ["Those were","1Fn3yvsq_60",5,"mono"],
+    ["In January","f2MvxGjKjaI",47,""],
+    ["By the end","th6WHv7auUQ",139,""]
   ],
   "anfield": [
-    ["", "@anfield", 0, "source:ANFIELD · 4 NOV 2025", ""],
-    ["Somebody", "@mural", 0, "", ""],
-    ["Inside", "@anfield_sub", 0, "source:ANFIELD · AP PHOTO / JON SUPER · 4 NOV 2025", ""],
-    ["He used to", "IpQzHz38Cxw", 0, "source:LIVERPOOL · ARCHIVE", "mono"],
-    ["Now he", "@anfield_trent", 0, "source:ANFIELD · AP PHOTO / JON SUPER", ""],
-    ["A year", "th6WHv7auUQ", 126, "", "mono"]
+    ["","@anfield",0,""],
+    ["Somebody","@mural",0,""],
+    ["Inside","@anfield_sub",0,""],
+    ["He used to","IpQzHz38Cxw",5,"mono"],
+    ["Now he","@anfield_trent",0,""],
+    ["A year","th6WHv7auUQ",126,"mono"]
   ],
   "england": [
-    ["", "_QkjRwR-lPw", 2, "source:22 MAY 2026 · CBS SPORTS GOLAZO", ""],
-    ["Trent had played", "JIsn0ISyG7U", 10, "source:THOMAS TUCHEL · ENGLAND", "mono"],
-    ["Trent missed", "_QkjRwR-lPw", 36, "england1", "dim"],
-    ["He got back", "JIsn0ISyG7U", 72, "england2", "dim"],
-    ["For now", "Jkwzk0_u-DY", 86, "source:REAL MADRID TRAINING · AUGUST 2026", ""],
-    ["where he fits", "Jkwzk0_u-DY", 96, "", "mono"]
+    ["","JIsn0ISyG7U",20,""],
+    ["Trent had played","JIsn0ISyG7U",10,"mono"],
+    ["Trent missed","JIsn0ISyG7U",30,""],
+    ["He got back","JIsn0ISyG7U",72,""],
+    ["For now","Jkwzk0_u-DY",86,""],
+    ["where he fits","Jkwzk0_u-DY",96,"mono"]
   ],
   "dumfries": [
-    ["", "hnKI4J8BIp0", 28, "source:JOSÉ MOURINHO · AUGUST 2026", ""],
-    ["In July", "@dumfries", 0, "source:REAL MADRID · JULY 2026", ""],
-    ["Watch what", "9fwhw2NHyVA", 186, "source:DENZEL DUMFRIES · INTER ARCHIVE", ""],
-    ["He wants", "9fwhw2NHyVA", 202, "", ""],
-    ["If Mourinho", "9fwhw2NHyVA", 256, "", ""],
-    ["And early", "FXO-j01R4Iw", 324, "source:CBS SPORTS GOLAZO · 2026/27", ""]
+    ["","hnKI4J8BIp0",28,""],
+    ["In July","9fwhw2NHyVA",225,""],
+    ["Watch what","9fwhw2NHyVA",186,""],
+    ["He wants","9fwhw2NHyVA",202,""],
+    ["If Mourinho","9fwhw2NHyVA",256,""],
+    ["And early","9fwhw2NHyVA",280,""]
   ],
   "malaga": [
-    ["", "FXO-j01R4Iw", 54, "source:30 AUG 2026 · CBS SPORTS GOLAZO", ""],
-    ["He played", "FXO-j01R4Iw", 381, "malaga", "dim"],
-    ["A week", "@inter_match", 0, "source:8 SEP 2026 · REAL MADRID vs INTER", ""],
-    ["This time", "FXO-j01R4Iw", 342, "inter_pivot", "dim"],
-    ["It was", "CdRjSMC-leI", 190, "source:CBS SPORTS GOLAZO · POST-MATCH", ""],
-    ["Mourinho's verdict", "CdRjSMC-leI", 64, "", ""]
+    ["","Jkwzk0_u-DY",104,""],
+    ["He played","Jkwzk0_u-DY",112,""],
+    ["A week","@inter_match",0,""],
+    ["This time","Jkwzk0_u-DY",144,""],
+    ["It was","CdRjSMC-leI",190,""],
+    ["Mourinho's verdict","CdRjSMC-leI",64,""]
   ],
   "inter_read": [
-    ["", "CdRjSMC-leI", 1, "inter78", "dim"],
-    ["Mourinho was pleased", "@inter_press", 0, "interq", "dim"],
-    ["With midfielders", "CdRjSMC-leI", 105, "source:CBS SPORTS GOLAZO · POST-MATCH", "mono"],
-    ["If that was", "CdRjSMC-leI", 433, "", ""],
-    ["A good emergency", "jntC-JcFM3A", 9, "", "mono"]
+    ["","CdRjSMC-leI",1,""],
+    ["Mourinho was pleased","@inter_press",0,""],
+    ["With midfielders","CdRjSMC-leI",105,"mono"],
+    ["If that was","CdRjSMC-leI",433,""],
+    ["A good emergency","Jkwzk0_u-DY",160,"mono"]
   ],
   "villarreal": [
-    ["", "jntC-JcFM3A", 16, "source:BERNABÉU · 10 OCT 2026", ""],
-    ["Trent starts", "jntC-JcFM3A", 140.5, "source:REAL MADRID vs VILLARREAL · ESPN", ""],
-    ["sends Mbappé", "jntC-JcFM3A", 141.9, "", ""],
-    ["That's exactly", "jntC-JcFM3A", 144.54, "", ""],
-    ["In the second", "jntC-JcFM3A", 575, "sub51", ""],
-    ["Then Vinícius", "jntC-JcFM3A", 1068, "", ""],
-    ["gets a red card", "jntC-JcFM3A", 1091.8, "", ""],
-    ["Madrid have", "jntC-JcFM3A", 1111, "score", "dim"],
-    ["Mourinho moves", "jntC-JcFM3A", 1132, "valv", ""]
+    ["","jntC-JcFM3A",16,""],
+    ["Trent starts","jntC-JcFM3A",140.5,""],
+    ["sends Mbappé","jntC-JcFM3A",141.9,""],
+    ["That's exactly","jntC-JcFM3A",144.54,""],
+    ["In the second","jntC-JcFM3A",575,""],
+    ["Then Vinícius","jntC-JcFM3A",1068,""],
+    ["gets a red card","jntC-JcFM3A",1091.8,""],
+    ["Madrid have","jntC-JcFM3A",1111,""],
+    ["Mourinho moves","jntC-JcFM3A",1132,""]
   ],
   "valverde": [
-    ["", "jntC-JcFM3A", 213, "source:FEDERICO VALVERDE · VILLARREAL", ""],
-    ["When Madrid", "jntC-JcFM3A", 1241, "", ""],
-    ["When they lose", "jntC-JcFM3A", 1318, "", ""],
-    ["Mourinho can", "jntC-JcFM3A", 1165, "", ""],
-    ["The adjustment", "@villarreal", 0, "", "dim"]
+    ["","jntC-JcFM3A",213,""],
+    ["When Madrid","jntC-JcFM3A",1241,""],
+    ["When they lose","jntC-JcFM3A",1318,""],
+    ["Mourinho can","jntC-JcFM3A",1165,""],
+    ["The adjustment","@villarreal",0,""]
   ],
   "shape": [
-    ["", "jntC-JcFM3A", 38, "source:BERNABÉU · 10 OCT 2026", "mono"],
-    ["If the winger", "@pitch_inside", 0, "", ""],
-    ["If that pass", "@pitch_loss", 0, "", ""],
-    ["With Dumfries", "9fwhw2NHyVA", 272, "source:DENZEL DUMFRIES · INTER ARCHIVE", ""],
-    ["With Trent", "Yxlb0rI_EUc", 472, "source:TRENT AT LIVERPOOL · ARCHIVE", ""],
-    ["Different strengths", "@valverde2", 0, "compare", "dim"]
+    ["","jntC-JcFM3A",38,"mono"],
+    ["If the winger","jntC-JcFM3A",1250,""],
+    ["If that pass","jntC-JcFM3A",1330,""],
+    ["With Dumfries","9fwhw2NHyVA",272,""],
+    ["With Trent","Yxlb0rI_EUc",472,""],
+    ["Different strengths","jntC-JcFM3A",1340,""]
   ],
   "minutes": [
-    ["", "wOPfaS4mjSk", 51, "games0", "dim"],
-    ["In the Clásico", "@clasico", 0, "source:25 OCT 2026 · FC BARCELONA vs REAL MADRID", ""],
-    ["Dumfries was", "@dumfries2", 0, "clasico1", "dim"],
-    ["Trent came", "th6WHv7auUQ", 192, "clasico2", "dim"],
-    ["That was", "mFTZ6mj7BbA", 19.5, "carra", "dim"],
-    ["He did start", "Ggtws6t5Nwo", 61, "source:RACING SANTANDER · 1 NOV 2026", ""],
-    ["and played", "Ggtws6t5Nwo", 215, "racing", "dim"],
-    ["A week like", "Ggtws6t5Nwo", 332, "", ""]
+    ["","wOPfaS4mjSk",51,""],
+    ["In the Clásico","@clasico",0,""],
+    ["Dumfries was","@dumfries2",0,""],
+    ["Trent came","th6WHv7auUQ",192,""],
+    ["That was","th6WHv7auUQ",187,""],
+    ["He did start","Ggtws6t5Nwo",240,""],
+    ["and played","Ggtws6t5Nwo",215,""],
+    ["A week like","Ggtws6t5Nwo",332,""]
   ],
   "start_count": [
-    ["", "Ggtws6t5Nwo", 0, "source:RACING SANTANDER · 1 NOV 2026", "mono"],
-    ["By the Racing", "Ggtws6t5Nwo", 15, "starts4", "dim"],
-    ["By the Real", "th6WHv7auUQ", 173, "starts5", "dim"],
-    ["And after the Inter", "CdRjSMC-leI", 310, "source:INTER · 8 SEP 2026", ""],
-    ["hadn't played", "Jkwzk0_u-DY", 48, "ucl", "dim"]
+    ["","Ggtws6t5Nwo",0,"mono"],
+    ["By the Racing","Ggtws6t5Nwo",15,""],
+    ["By the Real","th6WHv7auUQ",173,""],
+    ["And after the Inter","CdRjSMC-leI",310,""],
+    ["hadn't played","Jkwzk0_u-DY",48,""]
   ],
   "celta": [
-    ["", "PObvS1z7PXA", 16, "source:CELTA VIGO · 21 NOV 2026", ""],
-    ["That one", "@celta", 0, "celta", "dim"],
-    ["By December", "@sociedad", 0, "source:SAN SEBASTIÁN · 2 DEC 2026", ""],
-    ["with both", "@sociedad_valverde", 0, "lineup4", "dim"],
-    ["Those opportunities", "Ggtws6t5Nwo", 518, "source:RACING SANTANDER · 1 NOV 2026", ""],
-    ["Trent has had", "PObvS1z7PXA", 86, "source:CELTA VIGO · 21 NOV 2026", ""],
-    ["What he hasn't", "jntC-JcFM3A", 46, "source:REAL MADRID · ARCHIVE", "mono"]
+    ["","Ggtws6t5Nwo",310,""],
+    ["That one","@celta",0,""],
+    ["By December","@sociedad",0,""],
+    ["with both","t9I-vDwJVnI",23.4,""],
+    ["Those opportunities","Ggtws6t5Nwo",518,""],
+    ["Trent has had","Ggtws6t5Nwo",420,""],
+    ["What he hasn't","jntC-JcFM3A",46,"mono"]
   ],
   "mourinho": [
-    ["", "hnKI4J8BIp0", 106, "source:JOSÉ MOURINHO · ARCHIVE", ""],
-    ["His line", "hnKI4J8BIp0", 233, "mourinho", "dim"],
-    ["You can believe", "Yxlb0rI_EUc", 319, "source:TRENT AT LIVERPOOL · ARCHIVE", ""],
-    ["When you've found", "wOPfaS4mjSk", 500, "source:MADRID vs SEVILLA · 18 OCT 2026", ""]
+    ["","hnKI4J8BIp0",106,""],
+    ["His line","hnKI4J8BIp0",233,""],
+    ["You can believe","Yxlb0rI_EUc",319,""],
+    ["When you've found","wOPfaS4mjSk",500,""]
   ],
   "fair": [
-    ["", "th6WHv7auUQ", 164, "", "mono"],
-    ["Two big", "f2MvxGjKjaI", 37, "source:REAL MADRID TRAINING · ARCHIVE", ""],
-    ["He had to", "hnKI4J8BIp0", 72, "coaches2", "dim"],
-    ["He got back", "@england", 0, "source:ENGLAND RECALL · SEPTEMBER 2026", ""],
-    ["There are still", "Yxlb0rI_EUc", 547, "source:TRENT AT LIVERPOOL · ARCHIVE", ""],
-    ["Watch the one", "jntC-JcFM3A", 151.5, "source:VILLARREAL · REPLAY", ""],
-    ["on a day", "jntC-JcFM3A", 585, "", "mono"]
+    ["","th6WHv7auUQ",164,"mono"],
+    ["Two big","f2MvxGjKjaI",37,""],
+    ["He had to","hnKI4J8BIp0",72,""],
+    ["He got back","@england",0,""],
+    ["There are still","Yxlb0rI_EUc",547,""],
+    ["Watch the one","jntC-JcFM3A",156,""],
+    ["on a day","jntC-JcFM3A",585,"mono"]
   ],
   "verdict": [
-    ["", "Alfy5o0aBgY", 2080.7, "source:GARY NEVILLE · MARCH 2025", "mono"],
-    ["He named Valverde", "t9I-vDwJVnI", 47.4, "source:FEDERICO VALVERDE · REAL MADRID ARCHIVE", ""],
-    ["And the thing", "th6WHv7auUQ", 27, "", "mono"],
-    ["Madrid already had", "jntC-JcFM3A", 1270, "", ""],
-    ["Now Mourinho", "hnKI4J8BIp0", 112.5, "source:JOSÉ MOURINHO · ARCHIVE", ""],
-    ["So the next", "th6WHv7auUQ", 206, "", ""],
-    ["can he give", "th6WHv7auUQ", 80.88, "", "mono"],
-    ["Gary Neville", "Alfy5o0aBgY", 2086.8, "", "mono"],
-    ["Nobody listened", "th6WHv7auUQ", 13, "", "dim"]
+    ["","Alfy5o0aBgY",2080.7,"mono"],
+    ["He named Valverde","t9I-vDwJVnI",0,""],
+    ["And the thing","th6WHv7auUQ",42,"mono"],
+    ["Madrid already had","jntC-JcFM3A",1270,""],
+    ["Now Mourinho","hnKI4J8BIp0",112.5,""],
+    ["So the next","th6WHv7auUQ",206,""],
+    ["can he give","th6WHv7auUQ",80.88,"mono"],
+    ["Gary Neville","Alfy5o0aBgY",2086.8,"mono"],
+    ["Nobody listened","th6WHv7auUQ",13,""]
   ]
 }
