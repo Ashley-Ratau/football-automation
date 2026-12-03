@@ -5,7 +5,7 @@ Every animated value is computed per frame in Python and set directly before eac
 blender -b --factory-startup -P scene.py -- MODE [options]
   MODE  stills  : each shot's middle frame (and --extra frames) to _tmp/stills/
         render  : frames to _tmp/frames/NNNNN.png (skips frames already on disk)
-  --pct N  --samples N  --frames A-B  --step N  --out DIR  --shots S1,S2  --noray  --at t1,t2 (stills at these times)
+  --pct N  --samples N  --frames A-B  --step N  --out DIR  --shots S1,S2  --noray  --rtscale 1|2  --at t1,t2 (stills at these times)
 """
 import bpy, bmesh, math, json, os, sys, time
 from mathutils import Vector, Matrix, Euler, Quaternion
@@ -617,7 +617,7 @@ E.taa_render_samples = int(opt.get('samples', 32))
 E.use_shadows = True
 E.use_raytracing = not opt.get('noray', False)
 try:
-    E.ray_tracing_options.resolution_scale = '2'
+    E.ray_tracing_options.resolution_scale = str(opt.get('rtscale', '2'))
 except Exception:
     pass
 E.shadow_ray_count = 1; E.shadow_step_count = 6

@@ -33,3 +33,6 @@ work/secrets/
 *.wav
 *.mp3
 *.exe
+
+# Horror Shorts: downloadable PC render kits (they carry the soundtrack)
+horror-shorts/**/*_PC_render.zip

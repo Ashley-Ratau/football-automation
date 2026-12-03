@@ -8,6 +8,18 @@ import json, re, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 P = Path(__file__).resolve().parent
+def find_ffmpeg():
+    """ffmpeg on PATH, else $FFMPEG, else the imageio-ffmpeg binary (PC)"""
+    import os, shutil
+    if os.environ.get('FFMPEG'): return os.environ['FFMPEG']
+    if shutil.which('ffmpeg'): return shutil.which('ffmpeg')
+    try:
+        import imageio_ffmpeg; return imageio_ffmpeg.get_ffmpeg_exe()
+    except ImportError:
+        return 'ffmpeg'
+
+
+FFMPEG = find_ffmpeg()
 FPS, END, WD, HT = 30, 39.0, 1080, 1920
 NF = int(round(END * FPS))
 frames = P / '_tmp' / (sys.argv[1] if len(sys.argv) > 1 else 'frames')
@@ -56,7 +68,7 @@ def src_frame(f):
     return frames / f'{g:05d}.png'
 
 
-enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{WD}x{HT}', '-r', str(FPS), '-i', '-',
+enc = subprocess.Popen([FFMPEG, '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{WD}x{HT}', '-r', str(FPS), '-i', '-',
                         '-i', str(P / '_tmp/mix.wav'), '-map', '0:v', '-map', '1:a',
                         '-c:v', 'libx264', '-preset', 'slow', '-crf', '17', '-maxrate', '6M', '-bufsize', '12M', '-pix_fmt', 'yuv420p',
                         '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-t', f'{END:.3f}', '-movflags', '+faststart', str(out)],
