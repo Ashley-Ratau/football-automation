@@ -1,0 +1,121 @@
+{
+ "title": "Never Knock Back",
+ "length_s": 40,
+ "voice": {
+  "model_id": "eleven_v4",
+  "voice_id": "pNInz6obpgDQGcFmaJgB",
+  "voice_name": "Adam - Dominant, Firm"
+ },
+ "blackout_line": "L10",
+ "twist_line": "L14",
+ "lines": [
+  {
+   "type": "vo",
+   "speaker": "narrator",
+   "name": "L01",
+   "text": "In Gristle Row, when something knocks after dark, you never knock back."
+  },
+  {
+   "type": "vo",
+   "speaker": "narrator",
+   "name": "L02",
+   "text": "Every door stays shut."
+  },
+  {
+   "type": "vo",
+   "speaker": "narrator",
+   "name": "L03",
+   "text": "Tonight, Theo and his little sister were home alone."
+  },
+  {
+   "type": "vo",
+   "speaker": "narrator",
+   "name": "L04",
+   "text": "At midnight, something came to their door."
+  },
+  {
+   "type": "vo",
+   "speaker": "narrator",
+   "name": "L05",
+   "text": "Two slow knocks."
+  },
+  {
+   "type": "vo",
+   "speaker": "narrator",
+   "name": "L06",
+   "text": "Theo pulled his sister away."
+  },
+  {
+   "type": "vo",
+   "speaker": "narrator",
+   "name": "L07",
+   "text": "But she thought it was a game."
+  },
+  {
+   "type": "vo",
+   "speaker": "narrator",
+   "name": "L08",
+   "text": "She raised her little fist..."
+  },
+  {
+   "type": "vo",
+   "speaker": "narrator",
+   "name": "L09",
+   "text": "and knocked back. Twice."
+  },
+  {
+   "type": "vo",
+   "speaker": "narrator",
+   "name": "L10",
+   "text": "Every light on the street went out."
+  },
+  {
+   "type": "vo",
+   "speaker": "narrator",
+   "name": "L11",
+   "text": "When they came back,"
+  },
+  {
+   "type": "vo",
+   "speaker": "narrator",
+   "name": "L12",
+   "text": "only her red cap was left."
+  },
+  {
+   "type": "vo",
+   "speaker": "narrator",
+   "name": "L13",
+   "text": "And the front door was open."
+  },
+  {
+   "type": "vo",
+   "speaker": "narrator",
+   "name": "L14",
+   "text": "It can't see inside your house."
+  },
+  {
+   "type": "vo",
+   "speaker": "narrator",
+   "name": "L15",
+   "text": "Every knock you give back tells it one more child is home."
+  },
+  {
+   "type": "vo",
+   "speaker": "narrator",
+   "name": "L16",
+   "text": "She knocked twice."
+  },
+  {
+   "type": "vo",
+   "speaker": "narrator",
+   "name": "L17",
+   "text": "It had only taken one."
+  },
+  {
+   "type": "vo",
+   "speaker": "monster",
+   "name": "L18",
+   "text": "I heard two."
+  }
+ ]
+}
