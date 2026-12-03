@@ -255,6 +255,7 @@ vo = load_vo()
 fr = vo[:len(vo) // 2400 * 2400].reshape(-1, 2400)
 fdb = 20 * np.log10(np.sqrt(np.mean(fr ** 2, 1)) + 1e-12)
 vo *= db(-15 - np.median(fdb[fdb > np.max(fdb) - 30]))           # speech median at -15 dB
+vo[int((T_MON - 0.08) * SR):] *= db(4.0)                          # the monster's line sits on top of the mix
 
 sfx = np.zeros(N + SR * 6)
 LOG = []
@@ -297,9 +298,8 @@ place(creak(), T_OPEN, -18, 'door creak (peaks on open)')
 place(deep_impact(), wt('It', 'L14')['s'], -15, 'twist impact')
 place(scrape(), wt('one', 'L15')['s'] + 0.1, -22, 'claw scrape')
 place(riser(2.4), 35.5, -21, 'riser: it bends down')
-place(whoosh(), T_TWO, -22, 'head snap whoosh')
-place(trailer_hit(), T_LAST_END + 0.02, -11, 'TRAILER HIT')
-place(sting(), T_LAST_END + 0.02, -19, 'final sting')
+place(trailer_hit(), T_LAST_END + 0.12, -11, 'TRAILER HIT')
+place(sting(), T_LAST_END + 0.12, -19, 'final sting')
 sfx = sfx[:N]
 # keep the blackout truly silent (nothing but the VO) until the flashlight
 ti = np.arange(N) / SR
