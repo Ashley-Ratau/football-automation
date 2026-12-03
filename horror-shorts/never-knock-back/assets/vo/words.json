@@ -1,0 +1,758 @@
+[
+ {
+  "w": "In",
+  "line": "L01",
+  "speaker": "narrator",
+  "s": 0.0,
+  "e": 0.16
+ },
+ {
+  "w": "Gristle",
+  "line": "L01",
+  "speaker": "narrator",
+  "s": 0.16,
+  "e": 0.52
+ },
+ {
+  "w": "Row,",
+  "line": "L01",
+  "speaker": "narrator",
+  "s": 0.52,
+  "e": 0.82
+ },
+ {
+  "w": "when",
+  "line": "L01",
+  "speaker": "narrator",
+  "s": 1.14,
+  "e": 1.32
+ },
+ {
+  "w": "something",
+  "line": "L01",
+  "speaker": "narrator",
+  "s": 1.32,
+  "e": 1.68
+ },
+ {
+  "w": "knocks",
+  "line": "L01",
+  "speaker": "narrator",
+  "s": 1.68,
+  "e": 2.06
+ },
+ {
+  "w": "after",
+  "line": "L01",
+  "speaker": "narrator",
+  "s": 2.06,
+  "e": 2.4
+ },
+ {
+  "w": "dark,",
+  "line": "L01",
+  "speaker": "narrator",
+  "s": 2.4,
+  "e": 2.8
+ },
+ {
+  "w": "you",
+  "line": "L01",
+  "speaker": "narrator",
+  "s": 3.14,
+  "e": 3.22
+ },
+ {
+  "w": "never",
+  "line": "L01",
+  "speaker": "narrator",
+  "s": 3.22,
+  "e": 3.66
+ },
+ {
+  "w": "knock",
+  "line": "L01",
+  "speaker": "narrator",
+  "s": 3.66,
+  "e": 4.0
+ },
+ {
+  "w": "back.",
+  "line": "L01",
+  "speaker": "narrator",
+  "s": 4.0,
+  "e": 4.28
+ },
+ {
+  "w": "Every",
+  "line": "L02",
+  "speaker": "narrator",
+  "s": 4.5,
+  "e": 4.94
+ },
+ {
+  "w": "door",
+  "line": "L02",
+  "speaker": "narrator",
+  "s": 4.94,
+  "e": 5.28
+ },
+ {
+  "w": "stays",
+  "line": "L02",
+  "speaker": "narrator",
+  "s": 5.28,
+  "e": 5.7
+ },
+ {
+  "w": "shut.",
+  "line": "L02",
+  "speaker": "narrator",
+  "s": 5.7,
+  "e": 6.1
+ },
+ {
+  "w": "Tonight,",
+  "line": "L03",
+  "speaker": "narrator",
+  "s": 6.3,
+  "e": 6.6
+ },
+ {
+  "w": "Theo",
+  "line": "L03",
+  "speaker": "narrator",
+  "s": 6.84,
+  "e": 7.02
+ },
+ {
+  "w": "and",
+  "line": "L03",
+  "speaker": "narrator",
+  "s": 7.02,
+  "e": 7.26
+ },
+ {
+  "w": "his",
+  "line": "L03",
+  "speaker": "narrator",
+  "s": 7.26,
+  "e": 7.42
+ },
+ {
+  "w": "little",
+  "line": "L03",
+  "speaker": "narrator",
+  "s": 7.42,
+  "e": 7.62
+ },
+ {
+  "w": "sister",
+  "line": "L03",
+  "speaker": "narrator",
+  "s": 7.62,
+  "e": 8.02
+ },
+ {
+  "w": "were",
+  "line": "L03",
+  "speaker": "narrator",
+  "s": 8.02,
+  "e": 8.28
+ },
+ {
+  "w": "home",
+  "line": "L03",
+  "speaker": "narrator",
+  "s": 8.28,
+  "e": 8.48
+ },
+ {
+  "w": "alone.",
+  "line": "L03",
+  "speaker": "narrator",
+  "s": 8.48,
+  "e": 8.86
+ },
+ {
+  "w": "At",
+  "line": "L04",
+  "speaker": "narrator",
+  "s": 9.1,
+  "e": 9.28
+ },
+ {
+  "w": "midnight,",
+  "line": "L04",
+  "speaker": "narrator",
+  "s": 9.28,
+  "e": 9.68
+ },
+ {
+  "w": "something",
+  "line": "L04",
+  "speaker": "narrator",
+  "s": 10.04,
+  "e": 10.28
+ },
+ {
+  "w": "came",
+  "line": "L04",
+  "speaker": "narrator",
+  "s": 10.28,
+  "e": 10.64
+ },
+ {
+  "w": "to",
+  "line": "L04",
+  "speaker": "narrator",
+  "s": 10.64,
+  "e": 10.82
+ },
+ {
+  "w": "their",
+  "line": "L04",
+  "speaker": "narrator",
+  "s": 10.82,
+  "e": 11.02
+ },
+ {
+  "w": "door.",
+  "line": "L04",
+  "speaker": "narrator",
+  "s": 11.02,
+  "e": 11.4
+ },
+ {
+  "w": "Two",
+  "line": "L05",
+  "speaker": "narrator",
+  "s": 11.62,
+  "e": 11.94
+ },
+ {
+  "w": "slow",
+  "line": "L05",
+  "speaker": "narrator",
+  "s": 11.94,
+  "e": 12.48
+ },
+ {
+  "w": "knocks.",
+  "line": "L05",
+  "speaker": "narrator",
+  "s": 12.48,
+  "e": 13.06
+ },
+ {
+  "w": "Theo",
+  "line": "L06",
+  "speaker": "narrator",
+  "s": 13.36,
+  "e": 13.68
+ },
+ {
+  "w": "pulled",
+  "line": "L06",
+  "speaker": "narrator",
+  "s": 13.68,
+  "e": 14.04
+ },
+ {
+  "w": "his",
+  "line": "L06",
+  "speaker": "narrator",
+  "s": 14.04,
+  "e": 14.2
+ },
+ {
+  "w": "sister",
+  "line": "L06",
+  "speaker": "narrator",
+  "s": 14.2,
+  "e": 14.52
+ },
+ {
+  "w": "away.",
+  "line": "L06",
+  "speaker": "narrator",
+  "s": 14.52,
+  "e": 14.92
+ },
+ {
+  "w": "But",
+  "line": "L07",
+  "speaker": "narrator",
+  "s": 15.06,
+  "e": 15.22
+ },
+ {
+  "w": "she",
+  "line": "L07",
+  "speaker": "narrator",
+  "s": 15.22,
+  "e": 15.4
+ },
+ {
+  "w": "thought",
+  "line": "L07",
+  "speaker": "narrator",
+  "s": 15.4,
+  "e": 15.6
+ },
+ {
+  "w": "it",
+  "line": "L07",
+  "speaker": "narrator",
+  "s": 15.6,
+  "e": 15.74
+ },
+ {
+  "w": "was",
+  "line": "L07",
+  "speaker": "narrator",
+  "s": 15.74,
+  "e": 15.84
+ },
+ {
+  "w": "a",
+  "line": "L07",
+  "speaker": "narrator",
+  "s": 15.84,
+  "e": 15.96
+ },
+ {
+  "w": "game.",
+  "line": "L07",
+  "speaker": "narrator",
+  "s": 15.96,
+  "e": 16.26
+ },
+ {
+  "w": "She",
+  "line": "L08",
+  "speaker": "narrator",
+  "s": 16.44,
+  "e": 16.64
+ },
+ {
+  "w": "raised",
+  "line": "L08",
+  "speaker": "narrator",
+  "s": 16.64,
+  "e": 17.06
+ },
+ {
+  "w": "her",
+  "line": "L08",
+  "speaker": "narrator",
+  "s": 17.06,
+  "e": 17.24
+ },
+ {
+  "w": "little",
+  "line": "L08",
+  "speaker": "narrator",
+  "s": 17.24,
+  "e": 17.46
+ },
+ {
+  "w": "fist...",
+  "line": "L08",
+  "speaker": "narrator",
+  "s": 17.46,
+  "e": 17.88
+ },
+ {
+  "w": "and",
+  "line": "L09",
+  "speaker": "narrator",
+  "s": 17.88,
+  "e": 18.22
+ },
+ {
+  "w": "knocked",
+  "line": "L09",
+  "speaker": "narrator",
+  "s": 18.22,
+  "e": 18.56
+ },
+ {
+  "w": "back.",
+  "line": "L09",
+  "speaker": "narrator",
+  "s": 18.56,
+  "e": 19.02
+ },
+ {
+  "w": "Twice.",
+  "line": "L09",
+  "speaker": "narrator",
+  "s": 19.14,
+  "e": 19.46
+ },
+ {
+  "w": "Every",
+  "line": "L10",
+  "speaker": "narrator",
+  "s": 19.92,
+  "e": 20.38
+ },
+ {
+  "w": "light",
+  "line": "L10",
+  "speaker": "narrator",
+  "s": 20.38,
+  "e": 20.7
+ },
+ {
+  "w": "on",
+  "line": "L10",
+  "speaker": "narrator",
+  "s": 20.7,
+  "e": 20.9
+ },
+ {
+  "w": "the",
+  "line": "L10",
+  "speaker": "narrator",
+  "s": 20.9,
+  "e": 21.04
+ },
+ {
+  "w": "street",
+  "line": "L10",
+  "speaker": "narrator",
+  "s": 21.04,
+  "e": 21.32
+ },
+ {
+  "w": "went",
+  "line": "L10",
+  "speaker": "narrator",
+  "s": 21.32,
+  "e": 21.58
+ },
+ {
+  "w": "out.",
+  "line": "L10",
+  "speaker": "narrator",
+  "s": 21.58,
+  "e": 21.84
+ },
+ {
+  "w": "When",
+  "line": "L11",
+  "speaker": "narrator",
+  "s": 22.4,
+  "e": 22.96
+ },
+ {
+  "w": "they",
+  "line": "L11",
+  "speaker": "narrator",
+  "s": 22.96,
+  "e": 23.08
+ },
+ {
+  "w": "came",
+  "line": "L11",
+  "speaker": "narrator",
+  "s": 23.08,
+  "e": 23.3
+ },
+ {
+  "w": "back,",
+  "line": "L11",
+  "speaker": "narrator",
+  "s": 23.3,
+  "e": 23.56
+ },
+ {
+  "w": "only",
+  "line": "L12",
+  "speaker": "narrator",
+  "s": 23.8,
+  "e": 24.06
+ },
+ {
+  "w": "her",
+  "line": "L12",
+  "speaker": "narrator",
+  "s": 24.06,
+  "e": 24.3
+ },
+ {
+  "w": "red",
+  "line": "L12",
+  "speaker": "narrator",
+  "s": 24.3,
+  "e": 24.6
+ },
+ {
+  "w": "cap",
+  "line": "L12",
+  "speaker": "narrator",
+  "s": 24.6,
+  "e": 24.94
+ },
+ {
+  "w": "was",
+  "line": "L12",
+  "speaker": "narrator",
+  "s": 24.94,
+  "e": 25.22
+ },
+ {
+  "w": "left.",
+  "line": "L12",
+  "speaker": "narrator",
+  "s": 25.22,
+  "e": 25.54
+ },
+ {
+  "w": "And",
+  "line": "L13",
+  "speaker": "narrator",
+  "s": 25.6,
+  "e": 25.9
+ },
+ {
+  "w": "the",
+  "line": "L13",
+  "speaker": "narrator",
+  "s": 25.9,
+  "e": 26.02
+ },
+ {
+  "w": "front",
+  "line": "L13",
+  "speaker": "narrator",
+  "s": 26.02,
+  "e": 26.24
+ },
+ {
+  "w": "door",
+  "line": "L13",
+  "speaker": "narrator",
+  "s": 26.24,
+  "e": 26.54
+ },
+ {
+  "w": "was",
+  "line": "L13",
+  "speaker": "narrator",
+  "s": 26.54,
+  "e": 26.82
+ },
+ {
+  "w": "open.",
+  "line": "L13",
+  "speaker": "narrator",
+  "s": 26.82,
+  "e": 27.08
+ },
+ {
+  "w": "It",
+  "line": "L14",
+  "speaker": "narrator",
+  "s": 27.3,
+  "e": 27.66
+ },
+ {
+  "w": "can't",
+  "line": "L14",
+  "speaker": "narrator",
+  "s": 27.66,
+  "e": 27.98
+ },
+ {
+  "w": "see",
+  "line": "L14",
+  "speaker": "narrator",
+  "s": 27.98,
+  "e": 28.22
+ },
+ {
+  "w": "inside",
+  "line": "L14",
+  "speaker": "narrator",
+  "s": 28.22,
+  "e": 28.54
+ },
+ {
+  "w": "your",
+  "line": "L14",
+  "speaker": "narrator",
+  "s": 28.54,
+  "e": 28.82
+ },
+ {
+  "w": "house.",
+  "line": "L14",
+  "speaker": "narrator",
+  "s": 28.82,
+  "e": 29.26
+ },
+ {
+  "w": "Every",
+  "line": "L15",
+  "speaker": "narrator",
+  "s": 29.26,
+  "e": 29.88
+ },
+ {
+  "w": "knock",
+  "line": "L15",
+  "speaker": "narrator",
+  "s": 29.88,
+  "e": 30.16
+ },
+ {
+  "w": "you",
+  "line": "L15",
+  "speaker": "narrator",
+  "s": 30.16,
+  "e": 30.34
+ },
+ {
+  "w": "give",
+  "line": "L15",
+  "speaker": "narrator",
+  "s": 30.34,
+  "e": 30.58
+ },
+ {
+  "w": "back",
+  "line": "L15",
+  "speaker": "narrator",
+  "s": 30.58,
+  "e": 30.9
+ },
+ {
+  "w": "tells",
+  "line": "L15",
+  "speaker": "narrator",
+  "s": 30.9,
+  "e": 31.18
+ },
+ {
+  "w": "it",
+  "line": "L15",
+  "speaker": "narrator",
+  "s": 31.18,
+  "e": 31.36
+ },
+ {
+  "w": "one",
+  "line": "L15",
+  "speaker": "narrator",
+  "s": 31.36,
+  "e": 31.68
+ },
+ {
+  "w": "more",
+  "line": "L15",
+  "speaker": "narrator",
+  "s": 31.68,
+  "e": 31.98
+ },
+ {
+  "w": "child",
+  "line": "L15",
+  "speaker": "narrator",
+  "s": 31.98,
+  "e": 32.38
+ },
+ {
+  "w": "is",
+  "line": "L15",
+  "speaker": "narrator",
+  "s": 32.38,
+  "e": 32.62
+ },
+ {
+  "w": "home.",
+  "line": "L15",
+  "speaker": "narrator",
+  "s": 32.62,
+  "e": 32.92
+ },
+ {
+  "w": "She",
+  "line": "L16",
+  "speaker": "narrator",
+  "s": 33.12,
+  "e": 33.42
+ },
+ {
+  "w": "knocked",
+  "line": "L16",
+  "speaker": "narrator",
+  "s": 33.42,
+  "e": 33.7
+ },
+ {
+  "w": "twice.",
+  "line": "L16",
+  "speaker": "narrator",
+  "s": 33.7,
+  "e": 34.14
+ },
+ {
+  "w": "It",
+  "line": "L17",
+  "speaker": "narrator",
+  "s": 34.44,
+  "e": 34.7
+ },
+ {
+  "w": "had",
+  "line": "L17",
+  "speaker": "narrator",
+  "s": 34.7,
+  "e": 34.8
+ },
+ {
+  "w": "only",
+  "line": "L17",
+  "speaker": "narrator",
+  "s": 34.8,
+  "e": 35.02
+ },
+ {
+  "w": "taken",
+  "line": "L17",
+  "speaker": "narrator",
+  "s": 35.02,
+  "e": 35.32
+ },
+ {
+  "w": "one.",
+  "line": "L17",
+  "speaker": "narrator",
+  "s": 35.32,
+  "e": 35.74
+ },
+ {
+  "w": "I",
+  "line": "L18",
+  "speaker": "monster",
+  "s": 35.88,
+  "e": 36.22
+ },
+ {
+  "w": "heard",
+  "line": "L18",
+  "speaker": "monster",
+  "s": 36.22,
+  "e": 36.5
+ },
+ {
+  "w": "two.",
+  "line": "L18",
+  "speaker": "monster",
+  "s": 36.5,
+  "e": 36.84
+ }
+]
